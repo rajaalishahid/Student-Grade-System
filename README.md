@@ -31,10 +31,18 @@ This is a basic C++ console application that calculates total marks and grade of
 ## ▶ How to Run
 
 1. Compile:
+   ```bash
    g++ student_grade.cpp -o student_grade
+   ```
 
 2. Run:
+   ```bash
    ./student_grade
+   ```
+
+## Privacy
+
+Use fictional student records for testing and demonstrations.
 
 ## 👨‍💻 Author
 
